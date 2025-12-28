@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>For Bhavana 💛</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(to bottom, #fff1f5, #ffffff);
+            margin: 0;
+            padding: 0;
+            color: #444;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #d63384;
+        }
+
+        img {
+            width: 50%;
+            border-radius: 15px;
+            margin: 20px 0;
+        }
+
+        .message {
+            font-size: 16px;
+            line-height: 1.7;
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .song {
+            margin-top: 30px;
+        }
+
+        .song a {
+            text-decoration: none;
+            color: white;
+            background: #ff5c8a;
+            padding: 12px 20px;
+            border-radius: 30px;
+            display: inline-block;
+            font-weight: bold;
+        }
+
+        .footer {
+            margin-top: 30px;
+            font-style: italic;
+            color: #666;
+        }
+         /* ❤ FLOATING HEARTS */
+        .heart {
+            position: fixed;
+            bottom: -10px;
+            color: #ff5c8a;
+            font-size: 20px;
+            animation: floatUp 5s linear forwards;
+            opacity: 0.8;
+            z-index: 10;
+        }
+
+        @keyframes floatUp {
+            0% {
+                transform: translateY(0) scale(1);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-600px) scale(1.5);
+                opacity: 0;
+            }
+        }
+
+        /* 💖 POPUP */
+        .popup-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.4);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 999;
+        }
+
+        .popup {
+            background: #fff;
+            padding: 30px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            animation: popupFade 0.6s ease;
+        }
+
+        .popup h2 {
+            color: #ff5c8a;
+            margin-bottom: 10px;
+        }
+
+        .popup p {
+            font-size: 20px;
+            color: #444;
+        }
+
+        @keyframes popupFade {
+            from {
+                transform: scale(0.7);
+                opacity: 0;
+            }
+            to {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+     <!-- 💖 POPUP -->
+    <div class="popup-overlay" id="popupOverlay">
+        <div class="popup">
+            <h2>Wait....</h2>
+            <p>💖 Love you soo much 💖</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <h1>For My Girl 💛</h1>
+
+        <img src="photo.jpg" alt="Our Memory">
+
+        <div class="message">
+            <p>
+                Bhavanaaaaaa 💖,
+            </p>
+
+            <p>
+                I’ve carried these words quietly for a long time, and today I finally decided to write them.</p>
+                
+            <p> Even without many conversations or shared seats in class, you somehow became important to me.
+                i don't know exactly how or when it happened - it just did.
+                Sometimes a person becomes special not because of moments spent together,
+                but because of the way they make the world feel a little lighter.
+            </p>
+
+            <p>There were days I wished we talked more, days i hoped for even a small smile or hello.
+            Not because I expected anything, but because I genuinely cared and felt a connection I couldn't explain
+            </p>
+            <p>
+                You may never realize this, but your presence touched my heart in a very quiet way.
+                Just seeing you smile, or simply exist the way you do gave me comfort on days when i needed it the most.
+                Without knowing it , you became someone I cared about deeply.
+            </p>
+
+            <p>This message is not asking for anything in return, and it doesn't carry expectations. It's simply the
+            truth of a friendship I felt silently - pure, genuine, and fulled with warmth.
+            Some feeling don't need to be spoken often to be real , they live quietly and honestly in the heart.</p>
+            <p>
+                I just want you to know that the care I feel for you is real and heartfelt. It may be quiet and unspoken,
+                but it comes from a place of genuine love and admiration for who you are. I don't expect anything
+                in return - this is simply me being honest about my feelings. No matter where life takes us, my
+                heart will always wish the best for you, with love and respect.
+
+            </p>
+            
+            <p>Holding you tightly in my heart,</p>
+            <p>your Friend </p>
+            <p>Poojitha 💖</p>
+        </div>
+
+        <div class="song">
+            <p>🎶 A song that reminds me of you</p>
+            <a href="https://youtu.be/YDaOQz6-nrA?si=SxAjgWk5YKMwh0gm" target="_blank">
+                Play the Song
+            </a>
+        </div>
+
+        <div class="footer">
+            With endless love,<br>
+            <strong>Poojitha 💛</strong>
+        </div>
+    </div>
+     
+     <script>
+        // Floating hearts
+        function createHeart() {
+            const heart = document.createElement("div");
+            heart.classList.add("heart");
+            heart.innerHTML = "❤";
+            heart.style.left = Math.random() * 100 + "vw";
+            heart.style.fontSize = Math.random() * 10 + 15 + "px";
+            document.body.appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 5000);
+        }
+        setInterval(createHeart, 400);
+
+        // Popup after 5 seconds
+        setTimeout(() => {
+            document.getElementById("popupOverlay").style.display = "flex";
+        }, 5000);
+
+        // Close popup on click
+        document.getElementById("popupOverlay").addEventListener("click", () => {
+            document.getElementById("popupOverlay").style.display = "none";
+        });
+    </script>
+
+</body>
+</html>
+
+
